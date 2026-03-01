@@ -16,16 +16,18 @@ const projects = [
     role: "Individual"
   },
   {
-    title: "Concesionaria de Autos - Pagina web estatica",
+    title: "Maqueta concesionaria Perassi Multimarcas",
     description:
-      "Sitio web responsive desarrollado para una materia universitaria, con 5 secciones y enfoque en estructura de navegacion y maquetacion.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    repo: "https://github.com/JoaPerusia/concesionario-estatica.git",
+      "Sitio web responsive. Maqueta utilizada para presentar a posible cliente e implementarla como canal de ventas.",
+    stack: ["HTML", "CSS", "JS"],
+    repo: "https://github.com/JoaPerusia/Maqueta-Perassi-Multimarcas.git",
+    live: "https://joaperusia.github.io/Maqueta-Perassi-Multimarcas/index.html",
     images: [
-      "assets/proyectos/concesionaria-1.png",
-      "assets/proyectos/concesionaria-2.png",
-      "assets/proyectos/concesionaria-3.png",
-      "assets/proyectos/concesionaria-4.png"
+      "assets/proyectos/perassi-maqueta-1.png",
+      "assets/proyectos/perassi-maqueta-2.png",
+      "assets/proyectos/perassi-maqueta-3.png",
+      "assets/proyectos/perassi-maqueta-4.png",
+      "assets/proyectos/perassi-maqueta-5.png"
     ],
     status: "Finalizado",
     role: "Individual"
@@ -88,6 +90,16 @@ function renderProjects() {
                       <path d="M4.5 16l4.2-4.2c.45-.45 1.18-.45 1.63 0L13 14.4c.45.45 1.18.45 1.63 0l1.2-1.2c.45-.45 1.18-.45 1.63 0l2.04 2.04" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg>
                   </button>`
+                : ""
+            }
+            ${
+              project.live
+                ? `<a class="project-code-link" href="${project.live}" target="_blank" rel="noopener noreferrer" aria-label="Ver la pagina del proyecto: ${project.title}" title="Ver la pagina">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9"></circle>
+                      <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"></path>
+                    </svg>
+                  </a>`
                 : ""
             }
             <a class="project-code-link" href="${project.repo}" target="_blank" rel="noopener noreferrer" aria-label="Ver codigo en GitHub: ${project.title}">
